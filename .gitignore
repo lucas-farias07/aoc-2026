@@ -32,3 +32,11 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# Go binaries built inside day folders (no extension on Linux)
+day*/main
+day*/day[0-9]*
+
+# Rust build output
+target/
+**/*.rs.bk

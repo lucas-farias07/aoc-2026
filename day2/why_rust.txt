@@ -1,0 +1,1 @@
+for day 2, I will do it with rust since everything seems to be rustified these days and a bit of general comprehension of it is good
